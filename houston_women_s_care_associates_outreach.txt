@@ -1,0 +1,76 @@
+TandemReach — Outreach Sequence
+Clinic:    Houston Women's Care Associates
+Generated: 2026-05-06 10:19
+====================================================================
+
+--------------------------------------------------------------------
+INITIAL COLD EMAIL  *  Send Day 1
+--------------------------------------------------------------------
+Subject: OB/GYN prior auths eating 14 hours/week?
+
+Dr. Reyes,
+
+Most OB/GYN practices we partner with tell us prior authorizations for ultrasounds, MFM referrals, and LARC devices are quietly burning 10–15 staff hours every week — and that's before chasing denied claims for global OB billing.
+
+I work with women's health groups similar to Houston Women's Care Associates to automate prior auths, tighten the global OB billing workflow, and reduce no-show drag from prenatal patients (a chronic margin-killer in OB). On average, our clients see a 32% reduction in A/R days within 90 days and recover 6–9% of previously written-off OB claims.
+
+Would you be open to a 15-minute call to see whether the same pattern is showing up in your numbers? I'm happy to share an anonymized OB/GYN benchmark report either way — no pitch attached.
+
+Would Thursday or Friday afternoon work better for a quick look?
+
+Best,
+Manuel
+7135550000
+
+--------------------------------------------------------------------
+FOLLOW-UP 1  *  Send Day 3
+--------------------------------------------------------------------
+Subject: The hidden cost of global OB billing
+
+Dr. Reyes,
+
+Quick follow-up with one data point I thought you'd find useful: in a recent audit of 12 OB/GYN groups, we found that 7% of global OB packages were under-billed because antepartum visits weren't properly tracked when patients changed insurance mid-pregnancy.
+
+For a practice the size of Houston Women's Care Associates, that's typically a five- to six-figure annual leak — quiet, compounding, and rarely caught by in-house billers.
+
+Worth a 15-minute look at your numbers? I can pull a no-cost OB revenue snapshot for you using just a few denial reports.
+
+Best,
+Manuel
+7135550000
+
+--------------------------------------------------------------------
+FOLLOW-UP 2  *  Send Day 7
+--------------------------------------------------------------------
+Subject: How a Dallas OB group cut no-shows by 28%
+
+Dr. Reyes,
+
+Wanted to share a quick story. A 6-provider OB/GYN group in Dallas — similar size and payer mix to Houston Women's Care Associates — was struggling with prenatal no-shows and postpartum follow-up gaps that were hurting both HEDIS scores and revenue.
+
+Within 4 months of layering our automated outreach + RCM workflow on top of their existing EHR (no rip-and-replace), they cut no-shows by 28%, lifted postpartum visit completion to 91%, and added roughly $44K/month in collected revenue.
+
+Happy to walk you through exactly how — even if you only borrow one or two ideas. Open to a brief call next week?
+
+Best,
+Manuel
+7135550000
+
+--------------------------------------------------------------------
+FOLLOW-UP 3  *  Send Day 14
+--------------------------------------------------------------------
+Subject: Closing the loop, Dr. Reyes
+
+Dr. Reyes,
+
+I don't want to keep cluttering your inbox, so this will be my last note.
+
+If prior auths, OB global billing leakage, or prenatal no-shows aren't priorities at Houston Women's Care Associates right now, totally understandable — timing is everything.
+
+If they are, just reply with a single word — "benchmark" — and I'll send the OB/GYN report with no call required. You can decide from there.
+
+Wishing you and the team a strong quarter either way.
+
+Best,
+Manuel
+7135550000
